@@ -1,2 +1,7 @@
-# sid-devjavaweb-2026
-Handslab about Web Development with Java for the account of SID (UADB)
+# Foundations pour le developpement Web avec Java
+
+## Partie 1
+
+## Partie 2
+
+## Partie 3
